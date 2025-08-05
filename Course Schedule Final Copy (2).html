@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGH 101 Course Calendar Fall 2025</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            font-weight: 300;
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .reading-note {
+            background: #e8f4fd;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 0;
+            font-size: 0.95em;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th {
+            background: linear-gradient(135deg, #34495e, #2c3e50);
+            color: white;
+            padding: 15px 10px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.95em;
+            border-bottom: 3px solid #3498db;
+        }
+
+        .week-header {
+            background: linear-gradient(135deg, #3498db, #2980b9) !important;
+            color: white !important;
+            font-weight: 700;
+            font-size: 1.1em;
+            text-align: center;
+            padding: 20px;
+            border: none;
+        }
+
+        .week-purpose {
+            background: linear-gradient(135deg, #1abc9c, #16a085) !important;
+            color: white !important;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-align: left;
+            padding: 15px;
+            font-style: italic;
+        }
+
+        td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #ecf0f1;
+            vertical-align: top;
+            line-height: 1.5;
+        }
+
+        .date {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #2c3e50;
+            min-width: 120px;
+            text-align: center;
+            font-size: 0.95em;
+        }
+
+        .readings {
+            background: #fff9e6;
+            color: #8b4513;
+            font-size: 0.9em;
+        }
+
+        .due-date {
+            background: #ffe6e6;
+            font-weight: 600;
+            color: #c0392b;
+            font-size: 0.9em;
+        }
+
+        ul {
+            margin: 5px 0;
+            padding-left: 18px;
+        }
+
+        li {
+            margin: 6px 0;
+            line-height: 1.4;
+        }
+
+        tr:hover:not(.week-header):not(.week-purpose) {
+            background: #f8f9fa;
+            transform: scale(1.005);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: all 0.2s ease;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 10px;
+            }
+
+            .header {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            th, td {
+                padding: 10px 8px;
+                font-size: 0.85em;
+            }
+        }
+
+        .container {
+            animation: slideIn 0.5s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ENGH 101 Course Calendar</h1>
+            <p>Fall 2025</p>
+        </div>
+        
+        <div class="reading-note">
+            <strong>📚 Reading Expectations:</strong> All readings must be completed <strong>BEFORE</strong> the class date listed (not during or after class). For weeks with multiple readings, it's highly encouraged to read ahead or spread the reading across several days to stay on track!
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 12%;">Date</th>
+                    <th style="width: 40%;">In Class Activities</th>
+                    <th style="width: 30%;">Readings (complete BEFORE class)</th>
+                    <th style="width: 18%;">Assignments & Due Dates</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="4" class="week-header">Week 1</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Establish course expectations and metacognitive mindset</td>
+                </tr>
+                <tr>
+                    <td class="date">8/26 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Welcome & introductions</li>
+                            <li>Syllabus deep dive - grading, policies, expectations</li>
+                            <li>Course overview and philosophy</li>
+                        </ul>
+                    </td>
+                    <td class="readings">Syllabus only</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="date">8/28 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>LAA assignment introduction</li>
+                            <li>Metacognitive writing foundation</li>
+                            <li>Reflection strategies workshop</li>
+                        </ul>
+                    </td>
+                    <td class="readings">LAA Assignment Prompt<br>(detailed review in class)</td>
+                    <td class="due-date"><strong>8/29 (Fri):</strong><br>Syllabus Quiz</td>
+                </tr>
+                
+                <tr>
+                    <td colspan="4" class="week-header">Week 2</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Build rhetorical analysis foundation</td>
+                </tr>
+                <tr>
+                    <td class="date">9/2 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Rhetorical triangle lesson</li>
+                            <li>Rhetorical situation integration</li>
+                            <li>Guided practice with text</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"America is Facing a Literacy Crisis"</td>
+                    <td class="due-date">
+                        <strong>9/5 (Fri):</strong><br>Homework #1
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">9/4 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Carroll's rhetorical analysis method</li>
+                            <li>Breakout groups applying method</li>
+                            <li>Discussion of Carter-Tod analysis</li>
+                        </ul>
+                    </td>
+                    <td class="readings">
+                        "Backpacks vs. Briefcases" (Carroll)<br><br>
+                        "Rhetoric: A Broad Definition" (Carter-Tod)<br><br>
+                        <em>📖 Multiple readings - consider starting early!</em>
+                    </td>
+                    <td class="due-date">
+                        <strong>9/8 (Mon):</strong><br>Writing Reflection #1
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td colspan="4" class="week-header">Week 3</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Apply Week 2 tools across multiple texts, see conversations</td>
+                </tr>
+                <tr>
+                    <td class="date">9/9 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Comparative analysis introduction</li>
+                            <li>Side-by-side text comparison</li>
+                            <li>Language recognition focus</li>
+                        </ul>
+                    </td>
+                    <td class="readings">
+                        "Why Do Cartoon Villains Speak in Foreign Accents" (The Atlantic)<br><br>
+                        "Literacy is Not Liberation" (Inoue)<br><br>
+                        <em>📖 Multiple readings - consider starting early!</em>
+                    </td>
+                    <td class="due-date">
+                        <strong>9/12 (Fri):</strong><br>Homework #2
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">9/11 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Expanded comparison lesson</li>
+                            <li>Four-text analysis activity</li>
+                            <li>Language identity synthesis</li>
+                        </ul>
+                    </td>
+                    <td class="readings">
+                        "It Ain't What It Ain't"<br><br>
+                        "Should Writers Use Their Own English" (Young)<br><br>
+                        <em>📖 Multiple readings - consider starting early!</em>
+                    </td>
+                    <td class="due-date">
+                        <strong>9/15 (Mon):</strong><br>Reading Discussion #2
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td colspan="4" class="week-header">Week 4</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Academic writing mechanics for LAA "Analyze" portion</td>
+                </tr>
+                <tr>
+                    <td class="date">9/16 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Paragraph development techniques</li>
+                            <li>Source integration strategies</li>
+                            <li>Quote, paraphrase, summary practice</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Ten Ways to Think About Writing"</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="date">9/18 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Synthesis writing workshop</li>
+                            <li>Using LAA readings for practice</li>
+                            <li>Connecting sources effectively</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Annoying Ways People Use Sources"</td>
+                    <td class="due-date">
+                        <strong>9/19 (Fri):</strong><br>Homework #3<br><br>
+                        <strong>9/22 (Mon):</strong><br>Writing Reflection #2
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td colspan="4" class="week-header">Week 5</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Collaborative feedback and final LAA preparation</td>
+                </tr>
+                <tr>
+                    <td class="date">9/23 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Peer review training</li>
+                            <li>Quality feedback strategies</li>
+                            <li>Structured review practice</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"How to Write Meaningful Peer Response Praise"</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="date">9/25 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>LAA draft peer feedback</li>
+                            <li>Feedback reflection activity</li>
+                            <li>Final polishing strategies</li>
+                        </ul>
+                    </td>
+                    <td class="readings">LAA draft review</td>
+                    <td class="due-date">
+                        <strong>9/30 (Tue):</strong><br><span style="font-size: 1.1em; background: #c0392b; color: white; padding: 3px 8px; border-radius: 4px;">LAA PROJECT DUE</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 6</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Unit 2a begins - Research foundations and inquiry development</td>
+                </tr>
+                <tr>
+                    <td class="date">9/30 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>LAA Assignment Due</li>
+                            <li>Unit 2a introduction</li>
+                            <li>Research question development</li>
+                            <li>Inquiry process overview</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Understanding Discourse Communities: A Simple Guide to Six Essential Characteristics" by Dan Melzer (light skim focusing only on identifying the 6 key components)<br><br><strong>WATCH:</strong> "Inquiry Based Learning: The Ultimate Guide" (YouTube video - complete viewing before class)</td>
+                    <td class="due-date">
+                        <strong>9/30 (Tue):</strong><br><span style="background: #c0392b; color: white; padding: 3px 8px; border-radius: 4px;">LAA PROJECT DUE</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">10/2 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li><strong>GUEST:</strong> Audrey Richardson (Teaching & Learning Specialist) coming to our class</li>
+                            <li>Library instruction session</li>
+                            <li>Database navigation workshop</li>
+                            <li>Source evaluation strategies</li>
+                        </ul>
+                    </td>
+                    <td class="readings">TBA closer to date</td>
+                    <td class="due-date">
+                        <strong>10/6 (Mon):</strong><br>Reading Discussion #2
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 7</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Research process and source analysis skills</td>
+                </tr>
+                <tr>
+                    <td class="date">10/7 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Research question proposals</li>
+                            <li>Topic refinement workshop</li>
+                            <li>Source identification strategies</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Effective Research Questions" Handout (study before class for workshop application)</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="date">10/9 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Annotated bibliography workshop</li>
+                            <li>Source annotation practice</li>
+                            <li>Critical evaluation methods</li>
+                        </ul>
+                    </td>
+                    <td class="readings">Mike Caulfield's "SIFT (The Four Moves)"<br><br><strong>WATCH:</strong> Digital Inquiry Group's "Sort Fact from Fiction Online with Lateral Reading" (YouTube video - complete viewing before class)</td>
+                    <td class="due-date">
+                        <strong>10/10 (Fri):</strong><br>Homework #4<br><br>
+                        <strong>10/14 (Mon):</strong><br>Writing Reflection #3
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 8</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Annotated bibliography completion and source synthesis preparation</td>
+                </tr>
+                <tr>
+                    <td class="date">10/14 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Fall Break - Class meets as scheduled</li>
+                            <li>Annotated bibliography development</li>
+                            <li>Source connection strategies</li>
+                        </ul>
+                    </td>
+                    <td class="readings"><strong>NO NEW READINGS ASSIGNED</strong><br><br><strong>BRING:</strong> At least three sources you've found for your research topic (print or digital access)<br><br><strong>PREPARE:</strong> Your sources for annotation writing practice and genre analysis</td>
+                    <td class="due-date">
+                        <strong>10/14 (Tue):</strong><br>Writing Reflection #3
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">10/16 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Workshop Day</li>
+                            <li>Annotated Bibliography preparation</li>
+                            <li>Individual consultations</li>
+                        </ul>
+                    </td>
+                    <td class="readings"><strong>BRING:</strong> Your draft annotated bibliography materials for workshop<br><br><strong>NO NEW READINGS</strong> - focus on workshop preparation</td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 9</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Unit 2b begins - Synthesis matrix development</td>
+                </tr>
+                <tr>
+                    <td class="date">10/21 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Annotated Bibliography Due</li>
+                            <li>Unit 2b introduction</li>
+                            <li>Synthesis matrix concepts</li>
+                            <li>Source connection mapping</li>
+                        </ul>
+                    </td>
+                    <td class="readings">Unit 2b Assignment Prompt (introduction to synthesis work)<br><br>"FIU Writing and Literature Review and Using a Synthesis Matrix Document" (read before class)</td>
+                    <td class="due-date">
+                        <strong>10/21 (Tue):</strong><br><span style="background: #c0392b; color: white; padding: 3px 8px; border-radius: 4px;">ANNOTATED BIBLIOGRAPHY DUE</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">10/23 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Synthesis strategies workshop</li>
+                            <li>Matrix development practice</li>
+                            <li>Theme identification activities</li>
+                            <li><strong>📍 Class will be at GMU Library</strong></li>
+                        </ul>
+                    </td>
+                    <td class="readings">TBA closer to date</td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 10</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Synthesis skills development and composition practice</td>
+                </tr>
+                <tr>
+                    <td class="date">10/28 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Synthesis workshop - connecting multiple sources</li>
+                            <li>AI & climate justice synthesis activity</li>
+                            <li>Composition development strategies</li>
+                            <li>Collaborative synthesis practice</li>
+                        </ul>
+                    </td>
+                    <td class="readings">
+                        "The US must balance climate justice challenges in the era of artificial intelligence" (Brookings)<br><br>
+                        "Data Center Boom Risks Health of Already Vulnerable Communities" (TechPolicy.Press)<br><br>
+                        <em>📖 Multiple readings - start early!</em>
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="date">10/30 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Synthesis matrix development workshop</li>
+                            <li>Advanced source integration techniques</li>
+                            <li>Preparing for conferences</li>
+                            <li>Individual consultation preparation</li>
+                        </ul>
+                    </td>
+                    <td class="readings">Your synthesis matrix draft materials</td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 11</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Individual conferencing and synthesis project refinement</td>
+                </tr>
+                <tr>
+                    <td class="date">11/4 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Election Day - NO CLASS</li>
+                            <li>Individual online conferences begin</li>
+                            <li>One-on-one synthesis project consultations</li>
+                        </ul>
+                    </td>
+                    <td class="readings">No readings - focus on conference preparation and synthesis project completion</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="date">11/6 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Continued individual online conferences</li>
+                            <li>NO in-person class meeting</li>
+                            <li>One-on-one project consultations continue</li>
+                        </ul>
+                    </td>
+                    <td class="readings">No readings - conference week</td>
+                    <td class="due-date">
+                        <strong>⚠️ REMINDER:</strong><br>Synthesis & Analysis due Tuesday 11/11!
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 12</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Unit 3 begins - Public Writing Project introduction</td>
+                </tr>
+                <tr>
+                    <td class="date">11/11 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Synthesis & Analysis Project Due</li>
+                            <li>Unit 3 introduction</li>
+                            <li>Public Writing assignment overview</li>
+                            <li>Audience analysis workshop</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Public writing for social change, navigating genres"</td>
+                    <td class="due-date">
+                        <strong>11/11 (Tue):</strong><br><span style="background: #c0392b; color: white; padding: 3px 8px; border-radius: 4px;">SYNTHESIS & ANALYSIS DUE</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">11/13 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Genre exploration workshop</li>
+                            <li>Rhetorical situation analysis</li>
+                            <li>Public writing examples review</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Opportunities and the risk and leans in on Memes, ai and MAGA messaging online"</td>
+                    <td class="due-date">
+                        <strong>11/14 (Fri):</strong><br>Homework #5<br><br>
+                        <strong>11/17 (Mon):</strong><br>Reading Discussion #3
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 13</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Public writing development and audience research</td>
+                </tr>
+                <tr>
+                    <td class="date">11/18 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Audience research strategies</li>
+                            <li>Stakeholder identification</li>
+                            <li>Purpose clarification exercises</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Glance at Genre reading"</td>
+                    <td class="due-date">
+                        <strong>11/17 (Mon):</strong><br>Reading Discussion #3
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">11/20 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Problems, Stakeholders, & Purposes workshop</li>
+                            <li>Bridging synthesis to public writing</li>
+                            <li>Draft planning session</li>
+                        </ul>
+                    </td>
+                    <td class="readings">"Evolution of imitation writing"</td>
+                    <td class="due-date">
+                        <strong>11/21 (Fri):</strong><br>Homework #6<br><br>
+                        <strong>11/24 (Mon):</strong><br>Reading Discussion #4
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 14</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Public writing composition and draft development</td>
+                </tr>
+                <tr>
+                    <td class="date">11/25 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Draft development workshop</li>
+                            <li>Thesis development for public writing</li>
+                            <li>Source integration in public genres</li>
+                        </ul>
+                    </td>
+                    <td class="readings">No readings</td>
+                    <td class="due-date">
+                        <strong>11/24 (Mon):</strong><br>Reading Discussion #4
+                    </td>
+                </tr>
+                <tr>
+                    <td class="date">11/27 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Thanksgiving Break - NO CLASS</li>
+                        </ul>
+                    </td>
+                    <td class="readings">No readings - Thanksgiving Break</td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 15</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Final project completion and rhetorical reflection</td>
+                </tr>
+                <tr>
+                    <td class="date">12/2 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Rhetorical reflection workshop</li>
+                            <li>Final project polishing</li>
+                            <li>Metacognitive reflection strategies</li>
+                        </ul>
+                    </td>
+                    <td class="readings">No readings</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="date">12/4 (Thursday)</td>
+                    <td>
+                        <ul>
+                            <li>Final project workshop</li>
+                            <li>Peer feedback on complete drafts</li>
+                            <li>Final revisions and submission prep</li>
+                        </ul>
+                    </td>
+                    <td class="readings">No readings</td>
+                    <td class="due-date">
+                        <strong>12/5 (Fri):</strong><br>Homework #7<br><br>
+                        <strong>12/8 (Mon):</strong><br>Writing Reflection #5
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" class="week-header">Week 16</td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="week-purpose">Purpose: Course conclusion and final submission</td>
+                </tr>
+                <tr>
+                    <td class="date">12/9 (Tuesday)</td>
+                    <td>
+                        <ul>
+                            <li>Final Public Writing Project Due</li>
+                            <li>Course reflection and closure</li>
+                            <li>Semester review</li>
+                        </ul>
+                    </td>
+                    <td class="readings">No readings</td>
+                    <td class="due-date">
+                        <strong>12/9 (Tue):</strong><br><span style="font-size: 1.1em; background: #c0392b; color: white; padding: 3px 8px; border-radius: 4px;">PUBLIC WRITING PROJECT DUE</span><br><br>
+                        <strong>12/8 (Mon):</strong><br>Writing Reflection #5
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
